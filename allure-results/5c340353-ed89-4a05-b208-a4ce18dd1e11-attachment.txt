@@ -1,0 +1,11 @@
+6
+Row 2 data: 4 buildings
+Row 3 data: UAE,Dubai,829m,2010,1,
+
+Row 4 data: Saudi Arabia,Mecca,601m,2012,2,
+
+Row 5 data: Taiwan,Taipei,509m,2004,3,
+
+Row 6 data: China,Shanghai,492m,2008,4,
+
+Row 7 data: 

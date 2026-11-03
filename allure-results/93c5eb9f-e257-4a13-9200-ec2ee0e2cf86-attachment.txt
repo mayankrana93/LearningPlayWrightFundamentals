@@ -1,0 +1,8 @@
+{
+  "vehicleName": "XUV 7X0 AX7L",
+  "ownerName": "Mayank Rana",
+  "regNumber": "27 BH 1111 A",
+  "vehicleType": "SUV",
+  "year": "2027",
+  "notes": "I will buy this some day"
+}

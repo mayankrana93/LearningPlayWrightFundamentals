@@ -22,7 +22,7 @@ test('css locators', async ({ page }) => {
     console.log('Last (Span 7): ', span6)
 
     for (let i = 0; i < count; i++) {
-        let inth = allSpans.nth(i).textContent();
+        let inth = await allSpans.nth(i).textContent();
         console.log(inth);
     }
 
