@@ -74,9 +74,12 @@ A comprehensive, hands-on repository dedicated to learning and mastering end-to-
 │   │   └── 26_Right_Click.spec.ts
 │   ├── 11_JS_Alerts/                  # JavaScript alert, confirm, and prompt dialog handling
 │   │   └── 22_JS_Alerts.spec.ts
+│   ├── 12_Handle_SVG/                 # Handling SVG elements and icons
+│   │   └── 27_SVG_Project.spec.ts
 │   ├── Projects/                      # End-to-end practical automation scenarios
 │   │   ├── Project_06_WebTable.spec.ts
-│   │   └── Project_O7_Hover.spec.ts
+│   │   ├── Project_O7_Hover.spec.ts
+│   │   └── Project_08_Flipkart_Search.spec.ts
 │   └── example.spec.ts                # Default starter test suite
 ├── playwright.config.ts               # Playwright test runner configuration
 ├── tsconfig.json                      # TypeScript configuration

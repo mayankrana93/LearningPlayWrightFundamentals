@@ -13,4 +13,8 @@ test("Hover Menu", async ({ page }) => {
     await page.getByTestId("nav-account").hover();
 
     await page.waitForTimeout(5000);
+
+    const output = await page.locator("#output").innerText();
+
+    expect(output).toContain('"test-id-Hotel"');
 });

@@ -5,5 +5,7 @@ test("Right click check", async ({ page }) => {
 
     await page.locator("span.context-menu-one").first().click({ button: "right" });
 
+    await page.getByText("Copy", { exact: true }).first().click();
+
     await page.waitForTimeout(5000);
 });
